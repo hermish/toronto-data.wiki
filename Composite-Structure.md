@@ -24,3 +24,5 @@ The following diagram explores the structure of the project and their individual
     run: main entry point of the toolkit, run this
 
 # User Interaction
+
+Files marked with `*` represent the files which should be modified by the user. Those with `**` need to be created; more information can be found in the other wiki pages.
